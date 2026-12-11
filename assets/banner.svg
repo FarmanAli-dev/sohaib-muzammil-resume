@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Culinary arts resume banner</title>
+  <desc id="desc">A dark charcoal and warm gold abstract banner inspired by culinary professionalism.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141218"/>
+      <stop offset="0.52" stop-color="#221d28"/>
+      <stop offset="1" stop-color="#3b2a1d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="18%" r="62%">
+      <stop offset="0" stop-color="#e7bd6d" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#d3a35c" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#d3a35c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(35 14 14)">
+      <circle cx="3" cy="3" r="1" fill="#d8b878" opacity="0.08"/>
+    </pattern>
+    <pattern id="lines" width="64" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(-18 32 32)">
+      <path d="M0 0H64" stroke="#d8b878" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8f6731" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#e1bd77" stop-opacity="0.9"/>
+      <stop offset="0.82" stop-color="#e1bd77" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#8f6731" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#lines)"/>
+  <rect width="1200" height="360" fill="url(#dots)"/>
+  <rect width="1200" height="360" fill="url(#glow)"/>
+
+  <g fill="none" stroke="#e3bd73" stroke-opacity="0.16" stroke-width="1.4" stroke-linecap="round">
+    <path d="M1010 238c-18-28-18-64 0-92 18 28 18 64 0 92Z"/>
+    <path d="M1052 238c-18-28-18-64 0-92 18 28 18 64 0 92Z"/>
+    <path d="M1094 238c-18-28-18-64 0-92 18 28 18 64 0 92Z"/>
+    <path d="M1081 132c0 18-13 32-29 32s-29-14-29-32"/>
+    <path d="M150 292c22-18 48-18 70 0"/>
+    <path d="M132 310c30-14 62-14 92 0"/>
+    <path d="M180 274c8-42 34-66 70-66s62 24 70 66"/>
+  </g>
+
+  <g fill="#e3bd73" opacity="0.12">
+    <circle cx="139" cy="250" r="4"/>
+    <circle cx="239" cy="250" r="4"/>
+    <circle cx="339" cy="250" r="4"/>
+    <circle cx="439" cy="250" r="4"/>
+    <circle cx="1009" cy="292" r="4"/>
+    <circle cx="1109" cy="292" r="4"/>
+  </g>
+
+  <rect x="72" y="344" width="1056" height="1.5" fill="url(#goldLine)"/>
+  <rect x="72" y="350" width="1056" height="10" fill="#0f0d13" opacity="0.62"/>
+</svg>
