@@ -1,13 +1,15 @@
-# Muhammad Sohaib Muzammil — Resume
+# Muhammad Sohaib Muzammil — Personal Website
 
-A professional, print-ready HTML/CSS resume designed for culinary, hospitality, kitchen, barista, and front-of-house opportunities.
+A polished one-page personal website for a culinary arts professional, covering background, experience, skills, education, credentials, languages, and contact details.
 
 ## Files
 
-- `index.html` — Resume content and semantic structure
-- `styles.css` — A4 layout, typography, colors, and print styling
+- `index.html` — One-page website content and semantic structure
+- `styles.css` — Responsive dark/gold design system
 - `assets/profile.png` — Candidate portrait
-- `assets/banner.svg` — Custom warm charcoal/gold header banner
+- `assets/hero-bg.svg` — Custom hero background artwork
+- `assets/banner.svg` — Supporting banner artwork
+- `assets/favicon.svg` — Site icon
 
 ## Preview
 
@@ -16,5 +18,3 @@ Open `index.html` in a browser, or serve the folder locally:
 ```bash
 npx serve .
 ```
-
-Use the **Print / Save PDF** button to export the resume as a PDF.
